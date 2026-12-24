@@ -1,0 +1,157 @@
+{
+  "deal_name": "Project Kaveri",
+  "synthetic": true,
+  "planted_flags": [
+    {
+      "id": "KAV-01",
+      "title": "Customer concentration mismatch (38.2% vs 31.0%)",
+      "category": "tie_out_mismatch",
+      "expected_files": [
+        "01_CIM_Project_Kaveri.pdf",
+        "03_Financial_Model_FY23_FY26.xlsx"
+      ],
+      "match_keywords": [
+        "38.2",
+        "31",
+        "apex auto",
+        "concentration"
+      ]
+    },
+    {
+      "id": "KAV-02",
+      "title": "FY25 Revenue & EBITDA mismatch (CIM vs Audited)",
+      "category": "tie_out_mismatch",
+      "expected_files": [
+        "01_CIM_Project_Kaveri.pdf",
+        "02_Audited_Financials_FY25.pdf",
+        "03_Financial_Model_FY23_FY26.xlsx"
+      ],
+      "match_keywords": [
+        "142",
+        "134.2",
+        "28.4",
+        "21.8",
+        "revenue",
+        "ebitda"
+      ]
+    },
+    {
+      "id": "KAV-03",
+      "title": "Undisclosed promoter debt (INR 26.4 Cr vs INR 18.5 Cr in CIM)",
+      "category": "tie_out_mismatch",
+      "expected_files": [
+        "01_CIM_Project_Kaveri.pdf",
+        "03_Financial_Model_FY23_FY26.xlsx",
+        "02_Audited_Financials_FY25.pdf"
+      ],
+      "match_keywords": [
+        "26.4",
+        "18.5",
+        "7.9",
+        "debt",
+        "promoter"
+      ]
+    },
+    {
+      "id": "KAV-04",
+      "title": "Premature bill-and-hold revenue recognition (INR 9.8 Cr)",
+      "category": "revenue_recognition",
+      "expected_files": [
+        "02_Audited_Financials_FY25.pdf"
+      ],
+      "match_keywords": [
+        "bill-and-hold",
+        "9.8",
+        "delivery acceptance"
+      ]
+    },
+    {
+      "id": "KAV-05",
+      "title": "Change-of-control termination clause in top customer MSA",
+      "category": "change_of_control",
+      "expected_files": [
+        "04_Top_Customer_MSA_ApexAuto.docx"
+      ],
+      "match_keywords": [
+        "change-of-control",
+        "change of control",
+        "30 days",
+        "25%"
+      ]
+    },
+    {
+      "id": "KAV-06",
+      "title": "Above-market related-party factory lease (INR 3.6 Cr vs 1.5 Cr)",
+      "category": "related_party",
+      "expected_files": [
+        "05_Related_Party_Lease_Agreement.pdf",
+        "02_Audited_Financials_FY25.pdf"
+      ],
+      "match_keywords": [
+        "kaveri promoters holdings",
+        "3.6",
+        "1.5",
+        "lease"
+      ]
+    },
+    {
+      "id": "KAV-07",
+      "title": "Pending patent infringement suit by Bharat Robotics (INR 11.5 Cr)",
+      "category": "litigation",
+      "expected_files": [
+        "06_Litigation_Summary_Memo.docx",
+        "02_Audited_Financials_FY25.pdf"
+      ],
+      "match_keywords": [
+        "bharat robotics",
+        "11.5",
+        "patent infringement"
+      ]
+    },
+    {
+      "id": "KAV-08",
+      "title": "Tight DSCR debt covenant (1.38x vs 1.35x) and CoC acceleration",
+      "category": "debt_covenants",
+      "expected_files": [
+        "07_Debt_Facility_Term_Sheet.pdf"
+      ],
+      "match_keywords": [
+        "dscr",
+        "1.35x",
+        "1.38x",
+        "acceleration"
+      ]
+    },
+    {
+      "id": "KAV-09",
+      "title": "Core firmware patent IN-419882 held in founder's personal name",
+      "category": "ip_and_employment",
+      "expected_files": [
+        "09_IP_and_Patent_Register.txt"
+      ],
+      "match_keywords": [
+        "in-419882",
+        "personal",
+        "not assigned",
+        "vikram deshmukh"
+      ]
+    },
+    {
+      "id": "KAV-10",
+      "title": "Overdue AR (>180 days, INR 14.6 Cr), CFO resignation, GST demand (INR 3.2 Cr)",
+      "category": "working_capital",
+      "expected_files": [
+        "12_Working_Capital_Aging.xlsx",
+        "11_Board_Minutes_Q4_FY25.docx",
+        "10_Tax_Compliance_Status.pdf"
+      ],
+      "match_keywords": [
+        "14.6",
+        "6.2",
+        "overdue",
+        "cfo",
+        "3.2"
+      ]
+    }
+  ]
+}
